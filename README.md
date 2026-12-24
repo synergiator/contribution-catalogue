@@ -23,6 +23,8 @@ Nothing here scores, ranks or qualifies a repository. A null slot is unobserved,
 ```sh
 python3 scripts/validate.py
 python3 scripts/build_sqlite.py          # throwaway local SQLite index from the JSON
+python3 scripts/dump_sqlite.py --write   # write SQLite session edits back to JSON
+git config core.hooksPath .githooks      # enable pre-commit write-back + validation
 python3 scripts/check_sources.py            # needs gh, or KURL for non-GitHub URLs
 python3 scripts/update_repos.py             # dry-run: prints what would be added
 python3 -m unittest discover -s tests

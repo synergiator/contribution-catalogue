@@ -32,3 +32,13 @@ class CatalogueTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SqliteRoundtripTest(unittest.TestCase):
+    def test_roundtrip_is_lossless(self):
+        import tempfile, os
+        db = os.path.join(tempfile.mkdtemp(), "c.sqlite")
+        subprocess.run([sys.executable, "scripts/build_sqlite.py", "--out", db], cwd=ROOT, check=True, capture_output=True)
+        p = subprocess.run([sys.executable, "scripts/dump_sqlite.py", "--db", db], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertIn("no sqlite changes to write back", p.stdout)
