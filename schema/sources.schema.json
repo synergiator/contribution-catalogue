@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/synergiator/contribution-catalogue/schema/sources.schema.json",
+  "title": "Contribution catalogue discovery source",
+  "description": "A lead that points to repositories. A source is a source, reference implementation or candidate target — never automatically a contribution target.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "url", "reported_role", "status", "origin"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "format": "uri"},
+    "reported_role": {"type": "string"},
+    "status": {"enum": ["unverified", "verified", "stale", "unavailable"]},
+    "origin": {"type": "string"},
+    "license": {"type": ["string", "null"]},
+    "adapter": {"type": ["string", "null"]},
+    "checked_at": {"type": ["string", "null"], "format": "date"},
+    "last_http_status": {"type": ["integer", "null"]}
+  }
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "name": "oss-veda",
+    "url": "https://github.com/anujdevsingh/oss-veda",
+    "reported_role": "career ranking",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "oss-scout",
+    "url": "https://github.com/costajohnt/oss-scout",
+    "reported_role": "personalized discovery",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "agent-friendly-code",
+    "url": "https://github.com/hsnice16/agent-friendly-code",
+    "reported_role": "agent readiness",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Contributable",
+    "url": "https://github.com/gativarshney/contributable",
+    "reported_role": "maintainer health",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "ContribScout",
+    "url": "https://github.com/deahmedbacha/contribscout",
+    "reported_role": "MCP health scoring",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "OSS Opportunity Scout",
+    "url": "https://github.com/marketplace/actions/oss-opportunity-scout",
+    "reported_role": "career and paid work",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Superhuman",
+    "url": "https://github.com/gaurav0107/superhuman",
+    "reported_role": "multi-agent workflow",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Open Source Scout",
+    "url": "https://github.com/SamarthPyati/Open-Source-Scout",
+    "reported_role": "multi-agent discovery",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "SWE-CC",
+    "url": "https://github.com/dangtruong01/swe-cc-arxiv",
+    "reported_role": "policy compliance",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Awesome for Beginners",
+    "url": "https://github.com/MunGell/awesome-for-beginners",
+    "reported_role": "beginner directory",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Up for Grabs",
+    "url": "https://up-for-grabs.net/",
+    "reported_role": "directory",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Agentic First Contributions",
+    "url": "https://github.com/onchainengineer/agentic-first-contributions",
+    "reported_role": "agentic ecosystem",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Good First Issue",
+    "url": "https://goodfirstissue.dev/",
+    "reported_role": "issue directory",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Help Wanted",
+    "url": "https://helpwanted.dev/",
+    "reported_role": "issue directory",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "CodeTriage",
+    "url": "https://www.codetriage.com/",
+    "reported_role": "issue discovery",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "First Timers Only",
+    "url": "https://www.firsttimersonly.com/",
+    "reported_role": "beginner directory",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "CNCF Mentoring",
+    "url": "https://github.com/cncf/mentoring",
+    "reported_role": "mentorship",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "LFX Mentorship",
+    "url": "https://lfx.linuxfoundation.org/tools/mentorship/",
+    "reported_role": "mentorship",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  },
+  {
+    "name": "Git into GSoC",
+    "url": "https://gitintogsoc.me/docs/recommendations/",
+    "reported_role": "matching",
+    "status": "unverified",
+    "origin": "prior conversation",
+    "license": null,
+    "adapter": null,
+    "checked_at": null,
+    "last_http_status": null
+  }
+]
