@@ -2,7 +2,8 @@
   "slug": "hashicorp/terraform",
   "url": "https://github.com/hashicorp/terraform",
   "discovered_via": [
-    "claimability-lightweight-experiments-2026-12-24"
+    "claimability-lightweight-experiments-2026-12-24",
+    "Awesome for Beginners"
   ],
   "added_at": "2026-12-24",
   "status": "new",

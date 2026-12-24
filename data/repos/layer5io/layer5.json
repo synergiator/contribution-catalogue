@@ -1,0 +1,21 @@
+{
+  "slug": "layer5io/layer5",
+  "url": "https://github.com/layer5io/layer5",
+  "discovered_via": [
+    "Good First Issue",
+    "Help Wanted"
+  ],
+  "added_at": "2026-12-24",
+  "status": "new",
+  "status_checked_at": null,
+  "slots": {
+    "license": null,
+    "agent_guidance": null,
+    "contributing": null,
+    "has_issues": null,
+    "archived": null,
+    "outside_merges_90d": null,
+    "unassigned_bugs": null,
+    "activity": null
+  }
+}

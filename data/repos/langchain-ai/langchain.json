@@ -2,7 +2,8 @@
   "slug": "langchain-ai/langchain",
   "url": "https://github.com/langchain-ai/langchain",
   "discovered_via": [
-    "claimability-lightweight-experiments-2026-12-24"
+    "claimability-lightweight-experiments-2026-12-24",
+    "Agentic First Contributions"
   ],
   "added_at": "2026-12-24",
   "status": "new",

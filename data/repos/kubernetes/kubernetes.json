@@ -2,7 +2,11 @@
   "slug": "kubernetes/kubernetes",
   "url": "https://github.com/kubernetes/kubernetes",
   "discovered_via": [
-    "claimability-lightweight-experiments-2026-12-24"
+    "claimability-lightweight-experiments-2026-12-24",
+    "Awesome for Beginners",
+    "Up for Grabs",
+    "Good First Issue",
+    "CNCF Mentoring"
   ],
   "added_at": "2026-12-24",
   "status": "new",

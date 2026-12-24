@@ -1,0 +1,20 @@
+{
+  "slug": "canblmz1/prefix-safe-json",
+  "url": "https://github.com/canblmz1/prefix-safe-json",
+  "discovered_via": [
+    "Up for Grabs"
+  ],
+  "added_at": "2026-12-24",
+  "status": "new",
+  "status_checked_at": null,
+  "slots": {
+    "license": null,
+    "agent_guidance": null,
+    "contributing": null,
+    "has_issues": null,
+    "archived": null,
+    "outside_merges_90d": null,
+    "unassigned_bugs": null,
+    "activity": null
+  }
+}

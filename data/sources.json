@@ -105,9 +105,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "awesome-for-beginners-json",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "Up for Grabs",
@@ -116,9 +116,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "up-for-grabs-yaml",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "Agentic First Contributions",
@@ -127,9 +127,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "markdown-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "Good First Issue",
@@ -138,9 +138,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "html-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "Help Wanted",
@@ -149,9 +149,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "html-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "CodeTriage",
@@ -160,9 +160,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "html-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "First Timers Only",
@@ -171,9 +171,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "html-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "CNCF Mentoring",
@@ -182,9 +182,9 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "markdown-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   },
   {
     "name": "LFX Mentorship",
@@ -204,8 +204,8 @@
     "status": "unverified",
     "origin": "prior conversation",
     "license": null,
-    "adapter": null,
-    "checked_at": null,
-    "last_http_status": null
+    "adapter": "html-github-links",
+    "checked_at": "2026-12-24",
+    "last_http_status": 200
   }
 ]

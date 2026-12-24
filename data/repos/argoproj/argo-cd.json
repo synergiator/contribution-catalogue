@@ -2,7 +2,8 @@
   "slug": "argoproj/argo-cd",
   "url": "https://github.com/argoproj/argo-cd",
   "discovered_via": [
-    "claimability-lightweight-experiments-2026-12-24"
+    "claimability-lightweight-experiments-2026-12-24",
+    "Good First Issue"
   ],
   "added_at": "2026-12-24",
   "status": "new",
