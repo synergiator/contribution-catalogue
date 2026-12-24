@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write changes made in a local SQLite session back to the plain JSON files.
 
-The JSON files are the source of truth. SQLite is a convenience scratchpad
+The JSON files are the source of truth. SQLite is a throwaway local index
 built by build_sqlite.py; this script projects edits made in its `repos`,
 `slots` and `sources` tables back to data/repos/<owner>/<repo>.json and
 data/sources.json, validating every record first.

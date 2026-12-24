@@ -2,7 +2,7 @@
 
 Each public repo record carries eight `slots`. They start `null` and are written
 by claimability. Judgement fields (`band`, verdict, priority, notes) live in the
-private a private Synergiator overlay. A populated slot is:
+a private Synergiator overlay. A populated slot is:
 
 ```json
 {"value": "...", "observed_at": "YYYY-MM-DD", "evidence": "file path, URL or API field"}
@@ -24,7 +24,7 @@ in the operator workspace).
 | `activity` | `{pushed_at, latest_release_days}` |
 
 A null slot is **unobserved**: not a pass and not a fail. The 50-criterion
-full-screen score is not copied into this catalogue; the private scratchpad may
+full-screen score is not copied into this catalogue; a private overlay may
 reference a report.
 
 ## Discovery fields

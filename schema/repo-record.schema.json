@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/synergiator/contribution-catalogue/schema/repo-record.schema.json",
   "title": "Contribution catalogue repository record",
-  "description": "One record per GitHub repository. Discovery fields are written by the catalogue maintenance scripts. The eight evidence slots are written only by the claimability tool; they stay null until it observes them. Judgement and tracker state belong in the private contribution-scratchpad, not here.",
+  "description": "One record per GitHub repository. Discovery fields are written by the catalogue maintenance scripts. The eight evidence slots are written only by the claimability tool; they stay null until it observes them. Judgement and tracker state belong in a private Synergiator overlay, not here.",
   "type": "object",
   "additionalProperties": false,
   "required": [
