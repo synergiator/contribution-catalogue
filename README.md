@@ -16,7 +16,7 @@ A shared blackboard of repositories worth considering for upstream contributions
 
 Nothing here scores, ranks or qualifies a repository. A null slot is unobserved, not a pass.
 
-**This repo is the public catalogue only.** Judgement and tracker state — `band`, verdict, priority, relationship history, traps, exclusions, next actions — live in the private `synergiator/contribution-scratchpad`, which references records here by `slug`. `validate.py` rejects private keys in this repo.
+**This repo is the public catalogue only.** Judgement and tracker state — `band`, verdict, priority, relationship history, traps, exclusions, next actions — live in a private Synergiator overlay, which references records here by `slug`. `validate.py` rejects private keys in this repo.
 
 ## Commands
 

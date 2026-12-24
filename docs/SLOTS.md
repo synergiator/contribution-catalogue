@@ -2,7 +2,7 @@
 
 Each public repo record carries eight `slots`. They start `null` and are written
 by claimability. Judgement fields (`band`, verdict, priority, notes) live in the
-private `synergiator/contribution-scratchpad`. A populated slot is:
+private a private Synergiator overlay. A populated slot is:
 
 ```json
 {"value": "...", "observed_at": "YYYY-MM-DD", "evidence": "file path, URL or API field"}
