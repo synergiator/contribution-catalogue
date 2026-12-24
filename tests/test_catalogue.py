@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SLOTS = {"license", "agent_guidance", "contributing", "has_issues", "archived",
-         "outside_merges_90d", "unassigned_bugs", "activity", "band"}
+         "outside_merges_90d", "unassigned_bugs", "activity"}
 
 
 class CatalogueTest(unittest.TestCase):

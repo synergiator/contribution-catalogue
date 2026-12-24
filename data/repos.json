@@ -16,10 +16,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "SeleniumHQ/selenium",
@@ -38,10 +36,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "ag-ui-protocol/ag-ui",
@@ -60,10 +56,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "ansible/ansible",
@@ -82,10 +76,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "anthropics/claude-code",
@@ -104,10 +96,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "apache/airflow",
@@ -126,10 +116,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "apache/cloudstack",
@@ -148,10 +136,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "argoproj/argo-cd",
@@ -170,10 +156,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "biomejs/biome",
@@ -192,10 +176,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "block/goose",
@@ -214,10 +196,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "github/awesome-copilot",
@@ -236,10 +216,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "grafana/grafana",
@@ -258,10 +236,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "hashicorp/terraform",
@@ -280,10 +256,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "hashicorp/vault",
@@ -302,10 +276,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "kubernetes/kubernetes",
@@ -324,10 +296,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "langchain-ai/langchain",
@@ -346,10 +316,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "modelcontextprotocol/python-sdk",
@@ -368,10 +336,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "mvanhorn/last30days-skill",
@@ -390,10 +356,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "openai/codex",
@@ -412,10 +376,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "openbao/openbao",
@@ -434,10 +396,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "opentofu/opentofu",
@@ -456,10 +416,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "pallets/click",
@@ -478,10 +436,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "prometheus/prometheus",
@@ -500,10 +456,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "pypa/packaging",
@@ -522,10 +476,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "sst/opencode",
@@ -544,10 +496,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "supabase/supabase",
@@ -566,10 +516,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "synergiator/claimability",
@@ -588,10 +536,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "synergiator/grepai-engine",
@@ -610,10 +556,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "synergiator/rco",
@@ -632,10 +576,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "synergiator/shadow-candidates",
@@ -654,10 +596,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "tesslio/good-oss-citizen",
@@ -676,10 +616,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "thesysdev/openui",
@@ -698,10 +636,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "tldraw/tldraw",
@@ -720,10 +656,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "tree-sitter/tree-sitter-typescript",
@@ -742,10 +676,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "unicode-org/cldr",
@@ -764,10 +696,8 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   },
   {
     "slug": "zephyrproject-rtos/zephyr",
@@ -786,9 +716,7 @@
       "archived": null,
       "outside_merges_90d": null,
       "unassigned_bugs": null,
-      "activity": null,
-      "band": null
-    },
-    "latest_screen": null
+      "activity": null
+    }
   }
 ]

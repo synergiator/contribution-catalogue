@@ -2,7 +2,7 @@
 
 A shared blackboard of repositories worth considering for upstream contributions, and of the sources that point to them. It is **data and two small maintenance scripts**, not a scoring tool.
 
-- `data/repos.json` — one record per repository. Discovery fields are filled; the nine claimability slots are `null` until **claimability** observes them and writes them back.
+- `data/repos.json` — one record per repository. Discovery fields are filled; the eight claimability slots are `null` until **claimability** observes them and writes them back.
 - `data/sources.json` — the discovery leads (directories, mentorships, reference tools). `unverified` until a check confirms them.
 - `schema/` — JSON Schema for both files.
 - `scripts/` — `check_sources.py` verifies source leads; `update_repos.py` extracts repository URLs from sources into new null-slot records; `validate.py` checks the data against the schema and invariants.
@@ -12,9 +12,11 @@ A shared blackboard of repositories worth considering for upstream contributions
 | Who writes | What |
 |---|---|
 | catalogue scripts / scouts | `slug`, `url`, `discovered_via`, `added_at`, `status`, `status_checked_at` on repos; `status`, `checked_at`, `last_http_status` on sources |
-| claimability | the nine `slots` and `latest_screen` on each record — with `value`, `observed_at`, `evidence` |
+| claimability | the eight `slots` on each record — with `value`, `observed_at`, `evidence` |
 
 Nothing here scores, ranks or qualifies a repository. A null slot is unobserved, not a pass.
+
+**This repo is the public catalogue only.** Judgement and tracker state — `band`, verdict, priority, relationship history, traps, exclusions, next actions — live in the private `synergiator/contribution-scratchpad`, which references records here by `slug`. `validate.py` rejects private keys in this repo.
 
 ## Commands
 

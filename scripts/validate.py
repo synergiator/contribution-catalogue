@@ -6,8 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SLOTS = ["license", "agent_guidance", "contributing", "has_issues", "archived",
-         "outside_merges_90d", "unassigned_bugs", "activity", "band"]
-DISCOVERY = {"slug", "url", "discovered_via", "added_at", "status", "status_checked_at", "slots", "latest_screen"}
+         "outside_merges_90d", "unassigned_bugs", "activity"]
+DISCOVERY = {"slug", "url", "discovered_via", "added_at", "status", "status_checked_at", "slots"}
+PRIVATE_KEYS = {"band", "latest_screen", "verdict", "priority", "notes", "next_action", "relationship", "exceptions"}
 
 
 def load(name):
@@ -31,6 +32,10 @@ def check_repos(records, errors):
         for k, v in slots.items():
             if v is not None and not (isinstance(v, dict) and v.get("observed_at") and v.get("evidence")):
                 errors.append(f"{slug}.{k}: slot needs value, observed_at, evidence")
+        if PRIVATE_KEYS & set(r):
+            errors.append(f"{slug}: private field in public catalogue {PRIVATE_KEYS & set(r)}")
+        if PRIVATE_KEYS & set(slots):
+            errors.append(f"{slug}: private slot in public catalogue")
         if "url" in r and not r["url"] == f"https://github.com/{slug}":
             errors.append(f"{slug}: url does not match slug")
 

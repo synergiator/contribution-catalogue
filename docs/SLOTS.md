@@ -1,7 +1,8 @@
 # Evidence slots
 
-Each repo record carries nine `slots`. They start `null` and are written by
-claimability. A populated slot is:
+Each public repo record carries eight `slots`. They start `null` and are written
+by claimability. Judgement fields (`band`, verdict, priority, notes) live in the
+private `synergiator/contribution-scratchpad`. A populated slot is:
 
 ```json
 {"value": "...", "observed_at": "YYYY-MM-DD", "evidence": "file path, URL or API field"}
@@ -9,7 +10,7 @@ claimability. A populated slot is:
 
 The slot names are the eight signals of the claimability lightweight endpoint
 (`docs/superpowers/specs/2026-12-24-claimability-lightweight-endpoint-design.md`
-in the operator workspace), plus `band`.
+in the operator workspace).
 
 | Slot | Observed value |
 |---|---|
@@ -21,11 +22,10 @@ in the operator workspace), plus `band`.
 | `outside_merges_90d` | `{merged, sampled, median_days, sample}` |
 | `unassigned_bugs` | integer count |
 | `activity` | `{pushed_at, latest_release_days}` |
-| `band` | `likely | borderline | reject | own_repo` |
 
-A null slot is **unobserved**: not a pass and not a fail. The full-screen report
-(if any) is referenced in `latest_screen`; its 50-criterion score is not copied
-into this catalogue.
+A null slot is **unobserved**: not a pass and not a fail. The 50-criterion
+full-screen score is not copied into this catalogue; the private scratchpad may
+reference a report.
 
 ## Discovery fields
 

@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SLOTS = ["license", "agent_guidance", "contributing", "has_issues", "archived",
-         "outside_merges_90d", "unassigned_bugs", "activity", "band"]
+         "outside_merges_90d", "unassigned_bugs", "activity"]
 # a "sources" entry may carry an explicit repo list once an adapter reads it
 REPO_RE = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)/?$")
 
@@ -32,7 +32,6 @@ def new_record(slug, source_name, today):
         "status": "new",
         "status_checked_at": None,
         "slots": {k: None for k in SLOTS},
-        "latest_screen": None,
     }
 
 
