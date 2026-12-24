@@ -2,7 +2,8 @@
   "slug": "jupyter-widgets/ipywidgets",
   "url": "https://github.com/jupyter-widgets/ipywidgets",
   "discovered_via": [
-    "Good First Issue"
+    "Good First Issue",
+    "synergiator-catalogue-dump"
   ],
   "added_at": "2026-12-24",
   "status": "new",

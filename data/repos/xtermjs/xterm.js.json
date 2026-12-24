@@ -2,7 +2,8 @@
   "slug": "xtermjs/xterm.js",
   "url": "https://github.com/xtermjs/xterm.js",
   "discovered_via": [
-    "Good First Issue"
+    "Good First Issue",
+    "synergiator-catalogue-dump"
   ],
   "added_at": "2026-12-24",
   "status": "new",

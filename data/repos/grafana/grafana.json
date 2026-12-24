@@ -3,7 +3,8 @@
   "url": "https://github.com/grafana/grafana",
   "discovered_via": [
     "claimability-lightweight-experiments-2026-12-24",
-    "Good First Issue"
+    "Good First Issue",
+    "synergiator-catalogue-dump"
   ],
   "added_at": "2026-12-24",
   "status": "new",

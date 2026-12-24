@@ -2,7 +2,8 @@
   "slug": "bpmn-io/bpmn-js",
   "url": "https://github.com/bpmn-io/bpmn-js",
   "discovered_via": [
-    "Good First Issue"
+    "Good First Issue",
+    "synergiator-catalogue-dump"
   ],
   "added_at": "2026-12-24",
   "status": "new",
