@@ -15,13 +15,25 @@ def load(name):
     return json.loads((ROOT / name).read_text())
 
 
-def check_repos(records, errors):
+def repo_files():
+    base = ROOT / "data/repos"
+    return sorted(base.glob("*/*.json"))
+
+
+def load_repos():
+    return [json.loads(p.read_text()) for p in repo_files()]
+
+
+def check_repos(records, files, errors):
     seen = set()
-    for r in records:
+    for r, path in zip(records, files):
         slug = r.get("slug", "?")
         if slug in seen:
             errors.append(f"duplicate slug: {slug}")
         seen.add(slug)
+        expected = ROOT / "data/repos" / f"{r.get('slug','')}.json"
+        if path != expected:
+            errors.append(f"{slug}: filename {path} does not match slug path {expected}")
         if not set(r) <= DISCOVERY:
             errors.append(f"{slug}: unexpected top-level fields {set(r) - DISCOVERY}")
         slots = r.get("slots", {})
@@ -54,14 +66,16 @@ def main():
         import jsonschema
     except ImportError:
         jsonschema = None
-    repos = load("data/repos.json")
+    files = repo_files()
+    repos = load_repos()
     sources = load("data/sources.json")
     if jsonschema:
+        schema = load("schema/repo-record.schema.json")
         for rec in repos:
-            jsonschema.validate(rec, load("schema/repo-record.schema.json"))
+            jsonschema.validate(rec, schema)
         for src in sources:
             jsonschema.validate(src, load("schema/sources.schema.json"))
-    check_repos(repos, errors)
+    check_repos(repos, files, errors)
     check_sources(sources, errors)
     if errors:
         print("\n".join(errors), file=sys.stderr)

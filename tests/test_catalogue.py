@@ -17,7 +17,7 @@ class CatalogueTest(unittest.TestCase):
         self.assertIn("OK:", p.stdout)
 
     def test_records_have_null_slots(self):
-        repos = json.loads((ROOT / "data/repos.json").read_text())
+        repos = [json.loads(p.read_text()) for p in sorted((ROOT / "data/repos").glob("*/*.json"))]
         self.assertGreater(len(repos), 0)
         for r in repos:
             self.assertEqual(set(r["slots"]), SLOTS)

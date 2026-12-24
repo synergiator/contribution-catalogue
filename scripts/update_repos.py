@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Extract repository URLs from the source registry into new null-slot records.
 
-Writes only discovery fields on the repo records: slug, url, discovered_via,
-added_at, status (new), status_checked_at (null). Never touches non-null
-evidence slots. Dry-run by default; pass --write to apply.
+Writes one file per record at data/repos/<owner>/<repo>.json with only discovery
+fields: slug, url, discovered_via, added_at, status (new), status_checked_at
+(null). Never touches non-null evidence slots. Dry-run by default; --write applies.
 """
 import argparse
 import json
@@ -15,7 +15,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SLOTS = ["license", "agent_guidance", "contributing", "has_issues", "archived",
          "outside_merges_90d", "unassigned_bugs", "activity"]
-# a "sources" entry may carry an explicit repo list once an adapter reads it
 REPO_RE = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)/?$")
 
 
@@ -36,7 +35,6 @@ def new_record(slug, source_name, today):
 
 
 def candidates_from_sources(sources):
-    """Yield (slug, source_name) from sources that define a repositories list."""
     for s in sources:
         for url in s.get("repositories", []) or []:
             m = REPO_RE.match(url)
@@ -46,9 +44,10 @@ def candidates_from_sources(sources):
 
 def main(argv=None):
     p = argparse.ArgumentParser()
-    p.add_argument("--write", action="store_true", help="apply changes to data/repos.json")
+    p.add_argument("--write", action="store_true", help="apply changes to data/repos/")
     a = p.parse_args(argv)
-    repos = json.loads((ROOT / "data/repos.json").read_text())
+    files = sorted((ROOT / "data/repos").glob("*/*.json"))
+    repos = [json.loads(f.read_text()) for f in files]
     sources = json.loads((ROOT / "data/sources.json").read_text())
     have = existing_slugs(repos)
     today = date.today().isoformat()
@@ -63,9 +62,10 @@ def main(argv=None):
         print("no new repositories")
         return 0
     if a.write:
-        repos.extend(additions)
-        repos.sort(key=lambda r: r["slug"].lower())
-        (ROOT / "data/repos.json").write_text(json.dumps(repos, indent=2) + "\n")
+        for rec in additions:
+            out = ROOT / "data/repos" / f"{rec['slug']}.json"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(json.dumps(rec, indent=2) + "\n")
         print(f"wrote {len(additions)} records")
     else:
         print(f"dry-run: {len(additions)} records would be added (use --write)")
