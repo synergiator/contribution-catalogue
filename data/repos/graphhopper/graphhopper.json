@@ -2,7 +2,8 @@
   "slug": "graphhopper/graphhopper",
   "url": "https://github.com/graphhopper/graphhopper",
   "discovered_via": [
-    "Good First Issue"
+    "Good First Issue",
+    "andretips-2026-12-25"
   ],
   "added_at": "2026-12-24",
   "status": "new",
