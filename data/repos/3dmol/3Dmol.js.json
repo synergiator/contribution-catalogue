@@ -2,7 +2,8 @@
   "slug": "3dmol/3Dmol.js",
   "url": "https://github.com/3dmol/3Dmol.js",
   "discovered_via": [
-    "synergiator-catalogue-dump"
+    "synergiator-catalogue-dump",
+    "viz-2026-12-26"
   ],
   "added_at": "2026-12-25",
   "status": "new",

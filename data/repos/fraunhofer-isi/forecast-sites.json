@@ -2,7 +2,8 @@
   "slug": "fraunhofer-isi/forecast-sites",
   "url": "https://github.com/fraunhofer-isi/forecast-sites",
   "discovered_via": [
-    "synergiator-catalogue-dump"
+    "synergiator-catalogue-dump",
+    "viz-2026-12-26"
   ],
   "added_at": "2026-12-25",
   "status": "new",
