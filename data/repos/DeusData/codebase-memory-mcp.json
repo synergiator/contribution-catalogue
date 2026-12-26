@@ -1,0 +1,20 @@
+{
+  "slug": "DeusData/codebase-memory-mcp",
+  "url": "https://github.com/DeusData/codebase-memory-mcp",
+  "discovered_via": [
+    "andretips"
+  ],
+  "added_at": "2026-12-26",
+  "status": "new",
+  "status_checked_at": null,
+  "slots": {
+    "license": null,
+    "agent_guidance": null,
+    "contributing": null,
+    "has_issues": null,
+    "archived": null,
+    "outside_merges_90d": null,
+    "unassigned_bugs": null,
+    "activity": null
+  }
+}
